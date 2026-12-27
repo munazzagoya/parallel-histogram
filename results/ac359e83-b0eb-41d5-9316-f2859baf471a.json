@@ -1,0 +1,229 @@
+{
+  "id": "ac359e83-b0eb-41d5-9316-f2859baf471a",
+  "status": "completed",
+  "createdAt": "2026-12-24T12:03:05.193Z",
+  "updatedAt": "2026-12-24T12:03:05.312Z",
+  "config": {
+    "items": 1000000,
+    "bins": 16,
+    "distribution": "uniform",
+    "seed": 12345,
+    "variant": "private_padded",
+    "threads": 16,
+    "warmups": 1,
+    "repeats": 7,
+    "estimatedMemoryBytes": 4002304
+  },
+  "threadSettings": {
+    "OMP_PROC_BIND": "close",
+    "OMP_PLACES": "cores",
+    "OMP_DYNAMIC": "FALSE"
+  },
+  "events": [
+    {
+      "id": 1,
+      "type": "status",
+      "at": "2026-12-24T12:03:05.193Z",
+      "status": "queued"
+    },
+    {
+      "id": 2,
+      "type": "status",
+      "at": "2026-12-24T12:03:05.197Z",
+      "status": "running"
+    },
+    {
+      "id": 3,
+      "type": "progress",
+      "at": "2026-12-24T12:03:05.290Z",
+      "phase": "warmup",
+      "completed": 1,
+      "total": 1
+    },
+    {
+      "id": 4,
+      "type": "progress",
+      "at": "2026-12-24T12:03:05.292Z",
+      "phase": "measuring",
+      "completed": 1,
+      "total": 7
+    },
+    {
+      "id": 5,
+      "type": "progress",
+      "at": "2026-12-24T12:03:05.295Z",
+      "phase": "measuring",
+      "completed": 2,
+      "total": 7
+    },
+    {
+      "id": 6,
+      "type": "progress",
+      "at": "2026-12-24T12:03:05.297Z",
+      "phase": "measuring",
+      "completed": 3,
+      "total": 7
+    },
+    {
+      "id": 7,
+      "type": "progress",
+      "at": "2026-12-24T12:03:05.299Z",
+      "phase": "measuring",
+      "completed": 4,
+      "total": 7
+    },
+    {
+      "id": 8,
+      "type": "progress",
+      "at": "2026-12-24T12:03:05.301Z",
+      "phase": "measuring",
+      "completed": 5,
+      "total": 7
+    },
+    {
+      "id": 9,
+      "type": "progress",
+      "at": "2026-12-24T12:03:05.304Z",
+      "phase": "measuring",
+      "completed": 6,
+      "total": 7
+    },
+    {
+      "id": 10,
+      "type": "progress",
+      "at": "2026-12-24T12:03:05.306Z",
+      "phase": "measuring",
+      "completed": 7,
+      "total": 7
+    },
+    {
+      "id": 11,
+      "type": "completed",
+      "at": "2026-12-24T12:03:05.311Z",
+      "status": "completed"
+    }
+  ],
+  "result": {
+    "variant": "private_padded",
+    "selected_variant": "private_padded",
+    "threads_requested": 16,
+    "threads_used_samples": [
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "items": 1000000,
+    "bins": 16,
+    "distribution": "uniform",
+    "seed": 12345,
+    "warmups": 1,
+    "repeats": 7,
+    "private_memory_bytes": 2048,
+    "metrics": {
+      "validation_ms": {
+        "min": 0.619,
+        "median": 0.7561,
+        "max": 0.8387,
+        "samples": [
+          0.8013,
+          0.8272,
+          0.7561,
+          0.7186,
+          0.6535,
+          0.619,
+          0.8387
+        ]
+      },
+      "selection_ms": {
+        "min": 0,
+        "median": 0,
+        "max": 0,
+        "samples": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "allocation_ms": {
+        "min": 0.0049,
+        "median": 0.0053,
+        "max": 0.0139,
+        "samples": [
+          0.0052,
+          0.0139,
+          0.0061,
+          0.0053,
+          0.0051,
+          0.0049,
+          0.0071
+        ]
+      },
+      "count_ms": {
+        "min": 1.3104,
+        "median": 1.383,
+        "max": 1.9721,
+        "samples": [
+          1.4059,
+          1.383,
+          1.311,
+          1.3364,
+          1.3104,
+          1.9721,
+          1.4779
+        ]
+      },
+      "merge_ms": {
+        "min": 0.0006,
+        "median": 0.0006,
+        "max": 0.0007,
+        "samples": [
+          0.0006,
+          0.0006,
+          0.0006,
+          0.0006,
+          0.0006,
+          0.0007,
+          0.0006
+        ]
+      },
+      "total_ms": {
+        "min": 1.3194,
+        "median": 1.4013,
+        "max": 1.9817,
+        "samples": [
+          1.4153,
+          1.4013,
+          1.321,
+          1.3457,
+          1.3194,
+          1.9817,
+          1.4891
+        ]
+      },
+      "throughput_mitems_per_second": {
+        "min": 504.617248,
+        "median": 713.623064,
+        "max": 757.920267,
+        "samples": [
+          706.563979,
+          713.623064,
+          757.002271,
+          743.107676,
+          757.920267,
+          504.617248,
+          671.546572
+        ]
+      }
+    },
+    "verified": true
+  },
+  "endedAt": "2026-12-24T12:03:05.311Z"
+}
