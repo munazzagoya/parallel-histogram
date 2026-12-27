@@ -125,3 +125,8 @@ cache-miss and cache-line-bouncing counters were not collected. The measured
 JSON files in `results/` are included because the report relies on them;
 `.gitignore` excludes build outputs, dependencies, environment files, logs,
 and temporary files instead.
+
+## Author
+
+Munazza Goya
+
